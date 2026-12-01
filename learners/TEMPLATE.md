@@ -1,11 +1,11 @@
 # Name
 
-Write the name you would like your teammates to use.
+Shiva Mukkala
 
 ## One thing I want to learn
 
-Write one skill or topic you are curious about.
+I'm curious to learn and hands-on experinece on AI automation.
 
 ## Favourite tool
 
-Name a tool you enjoy using and why.
+VS code ,as it is user freindly
