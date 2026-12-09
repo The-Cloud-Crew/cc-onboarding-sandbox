@@ -1,11 +1,11 @@
 # Name
 
-Write the name you would like your teammates to use.
+Calum Balish
 
 ## One thing I want to learn
 
-Write one skill or topic you are curious about.
+Linux and Cybersecurity fundamentals and how we keep cloud environments secure.
 
 ## Favourite tool
 
-Name a tool you enjoy using and why.
+Obsidian for note visualisation & markdown
