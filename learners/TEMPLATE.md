@@ -1,11 +1,11 @@
 # Name
 
-Write the name you would like your teammates to use.
+Taylor Barnard
 
 ## One thing I want to learn
 
-Write one skill or topic you are curious about.
+AWS and AWS core services
 
 ## Favourite tool
 
-Name a tool you enjoy using and why.
+Github
